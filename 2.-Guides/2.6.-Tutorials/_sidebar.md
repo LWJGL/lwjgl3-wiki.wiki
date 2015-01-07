@@ -4,7 +4,7 @@
 - [[Ray tracing with OpenGL Compute Shaders (Part II)|2.6.2.-Ray-tracing-with-OpenGL-Compute-Shaders-(Part-II)]]
 - [[Input handling with GLFW|2.6.3-Input-handling-with-GLFW]]
 - [[Basics of modern OpenGL (Part I)|2.6.4-Basics-of-modern-OpenGL-(Part-I)]]
-- [[Basics of modern OpenGL (Part II)|2.6.4-Basics-of-modern-OpenGL-(Part-II)]]
+- [[Basics of modern OpenGL (Part II)|2.6.5-Basics-of-modern-OpenGL-(Part-II)]]
 
 ---
 [[back|2.6.-Tutorial-Index]]
