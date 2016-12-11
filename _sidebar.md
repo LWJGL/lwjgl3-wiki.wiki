@@ -2,10 +2,8 @@
 ---
 ### Getting Started
 - [[Overview|1.1.-Overview]]
-- [[Why a new version?|1.2.-Why-a-new-version]]
-- [[Roadmap|1.3.-Roadmap]]
-- [[Install|1.4.-Install]]
-- [[Bindings FAQ|1.5.-Bindings-FAQ]]
+- [[Install|1.2.-Install]]
+- [[Bindings FAQ|1.4.-Bindings-FAQ]]
 
 ### Guides
 - [[OpenAL|2.1.-OpenAL]]
@@ -20,8 +18,6 @@
 - [API Reference](http://javadoc.lwjgl.org)
 
 ### Contribute
-- [[Introduction|4.1.-Introduction]]
-- [[TODO|4.2.-TODO]]
-- [[Setup|4.3.-Setup]]
-- [[Guidelines|4.4.-Guidelines]]
-- [[The Generator|4.5.-The-Generator]]
+- [[Setup|4.1.-Setup]]
+- [[Guidelines|4.2.-Guidelines]]
+- [[The Generator|4.3.-The-Generator]]
