@@ -1,10 +1,24 @@
-### Introduction
+### Welcome
 
-The Lightweight Java Game Library (LWJGL) is a solution aimed directly at professional and amateur Java programmers alike to enable commercial quality games to be written in Java. LWJGL provides developers access to high performance cross-platform libraries such as OpenGL (Open Graphics Library), OpenCL (Open Computing Language) and OpenAL (Open Audio Library) allowing for state of the art 3D games and 3D sound. Additionally LWJGL provides access to controllers such as Gamepads, Steering wheels and Joysticks. All in a simple and straight forward API.
+If you are reading this, you're interested in learning more about LWJGL. You'd be pleased to know
+that there's not much to learn. LWJGL provides access to native APIs through Java. If you're
+familiar with the native API, then you'll be familiar with the corresponding LWJGL bindings. If
+you are not familiar with the native API, then you should be looking at its documentation or
+tutorials that may be available.
 
-LWJGL version 3 is a _complete rewrite_ of LWJGL. This is currently a **work-in-progress**. LWJGL version 2 can be found [here](https://github.com/LWJGL/lwjgl).
+Trying to learn the API via LWJGL is possible (a lot of javadoc is included), but not very
+productive. The Vulkan bindings for example include full API reference, but that's different from
+reading the Vulkan specification. A more complete understanding of the native APIs is essential to
+getting the most out of LWJGL.
 
-- Website: [http://lwjgl.org](http://lwjgl.org)
-- Forum: [http://forum.lwjgl.org](http://forum.lwjgl.org)
-- Blog: [http://blog.lwjgl.org](http://blog.lwjgl.org)
-- Bugs/Suggestions: [https://github.com/LWJGL/lwjgl3/issues](https://github.com/LWJGL/lwjgl3/issues)
+LWJGL is a Java library and often Java developers have no experience with native languages. This 
+will not stop you from using LWJGL, but getting familiar with the basics of C would be a very
+useful investment. It will help you understand the design and semantics of LWJGL, it will make
+existing resources (native sample code, tutorials, etc) much more accessible and it will help with
+using the native APIs effectively.
+
+*tl;dr*
+
+- Get familiar with C.
+- Get familiar with the native APIs you use.
+- Read the FAQ and Troubleshooting pages.
