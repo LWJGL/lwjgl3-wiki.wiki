@@ -14,7 +14,7 @@
 - [[Tutorials|2.6.-Tutorial-Index]]
 
 ### Reference
-- [[Architecture|3.1.-Architecture]]
+- [[Modules and Packages|3.1.-Modules-and-Packages]]
 - [API Reference](http://javadoc.lwjgl.org)
 
 ### Contribute
